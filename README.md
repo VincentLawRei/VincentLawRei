@@ -10,7 +10,8 @@ I own architecture, production stability and mentoring, and actively use AI tool
 - **Prevented ~$37K loss** by catching a critical Wildberries API failure on a weekend that would have applied a 70% discount to the whole catalog.
 - **Reduced operating costs by ~$19K/year** by re-architecting data storage (PostgreSQL, ClickHouse, MSSQL) and segmentation for 30,000+ SKUs.
 - **Scaled data pipelines** to crawl ~2M pages per day using async Python, RabbitMQ (30+ workers) and Kafka.
-- **Built a self-hosted RAG service** over internal docs for 20+ employees (FastAPI, LangChain, Qdrant, Ollama), keeping data within the company perimeter.
+- **Automated e-commerce content generation:** built an end-to-end pipeline using computer vision (product masking) and dynamic data rendering to auto-generate marketplace infographics, eliminating manual design work.
+- **Built a self-hosted RAG service** over internal documentation for 20+ employees (FastAPI, LangChain, Qdrant, Ollama), keeping all data within the company perimeter.
 
 ## 🛠 Tech Stack
 
